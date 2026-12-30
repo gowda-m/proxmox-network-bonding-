@@ -102,9 +102,6 @@ source /etc/network/interfaces.d/*
 
 Save the configuration:
 
-* Press Ctrl + O
-* Press Enter
-* Press Ctrl + X
 
 **Note:** Verify actual NIC names and preserve any existing required network settings.
 
